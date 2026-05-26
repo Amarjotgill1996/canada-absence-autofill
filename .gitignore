@@ -1,0 +1,23 @@
+# Personal data — never commit these
+absences.csv
+auth.json
+
+# Runtime files
+progress.txt
+absences_log.txt
+screenshots/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
